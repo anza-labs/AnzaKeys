@@ -1,0 +1,11 @@
+(version 1)
+
+# KiCad's nominal 0201 capacitor and resistor lands have a 0.18 mm copper gap.
+(rule "0201 land spacing"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && (A.memberOfFootprint('Capacitor_SMD:C_0201_0603Metric') || A.memberOfFootprint('Resistor_SMD:R_0201_0603Metric')) && (B.memberOfFootprint('Capacitor_SMD:C_0201_0603Metric') || B.memberOfFootprint('Resistor_SMD:R_0201_0603Metric'))")
+  (constraint clearance (min 0.18mm)))
+
+# The side-actuated switch has 0.225 mm nominal pad setback.
+(rule "Side switch pad setback"
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('SW1')")
+  (constraint edge_clearance (min 0.20mm)))

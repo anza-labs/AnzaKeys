@@ -1,0 +1,43 @@
+name: Create draft release
+
+on:
+  push:
+    tags:
+      - '**'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@9f698171ed81b15d1823a05fc7211befd50c8ae0 # v6.0.3
+        with:
+          persist-credentials: false
+
+      - name: Install KiCad 10
+        run: |
+          sudo add-apt-repository --yes --no-update ppa:kicad/kicad-10.0-releases
+          sudo apt-get update
+          sudo apt-get install --yes --no-install-recommends kicad
+
+      - name: Build release assets
+        run: |
+          make pcbs sboms
+          mkdir -p _out/release
+          for board in Type-A Type-C; do
+            cp "_out/$board/$board-gerbers.zip" "_out/release/"
+            cp "_out/$board/bom.csv" "_out/release/$board-bom.csv"
+            cp "_out/$board/parts-bom.csv" "_out/release/$board-parts-bom.csv"
+            cp "_out/$board/sbom.cdx.json" "_out/release/$board-sbom.cdx.json"
+            kicad-cli sch export pdf --output "_out/release/$board-schematic.pdf" "$board/$board.kicad_sch"
+          done
+
+      - name: Create GitHub release draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: gh release create --draft --verify-tag --generate-notes -- "$TAG" _out/release/*

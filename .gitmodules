@@ -1,0 +1,3 @@
+[submodule ".agents/kicad-happy"]
+	path = .agents/kicad-happy
+	url = https://github.com/aklofas/kicad-happy

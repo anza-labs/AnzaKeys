@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "AnzaKeys")(type "KiCad")(uri "${KIPRJMOD}/../Shared/AnzaKeys.pretty")(options "")(descr ""))
+)

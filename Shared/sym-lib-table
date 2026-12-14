@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "AnzaKeys")(type "KiCad")(uri "${KIPRJMOD}/AnzaKeys.kicad_sym")(options "")(descr ""))
+)

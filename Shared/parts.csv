@@ -1,0 +1,19 @@
+Value,Footprint,Manufacturer,Part Number,LCSC Part Number,Status,Notes
+1uF,Capacitor_SMD:C_0402_1005Metric,Samsung Electro-Mechanics,CL05A105KA5NQNC,C52923,Candidate,25 V X5R ±10%. Check effective capacitance at 5 V.
+4.7uF,Capacitor_SMD:C_0603_1608Metric,Samsung Electro-Mechanics,CL10A475KO8NNNC,C19666,Candidate,16 V X5R ±10%. Check effective capacitance at each supply voltage.
+0.1uF,Capacitor_SMD:C_0201_0603Metric,Murata,GRM033R61A104KE15D,C76934,Candidate,10 V X5R
+15pF,Capacitor_SMD:C_0201_0603Metric,Murata,GRM0335C1H150JA01D,C85891,Candidate,50 V C0G. RP2350 reference crystal load capacitor.
+LED_Green,LED_SMD:LED_0603_1608Metric,Lite-On,LTST-C190KGKT,C125094,Candidate,0603 yellow-green LED. Confirm brightness on the prototype.
+3.3uH,Inductor_SMD:L_Murata_DFE201610P,TDK,VLS201612HBX-3R3M-1,C2042572,Candidate,"2.0 x 1.6 mm shielded inductor, 1.2 mm maximum height, 1.38 A saturation current at 30% inductance drop and 209 mΩ maximum DCR."
+33R,Resistor_SMD:R_0201_0603Metric,Yageo,RC0201FR-0733RL,C295794,Candidate,33 ohm 1%
+27R,Resistor_SMD:R_0201_0603Metric,Yageo,RC0201FR-0727RL,C273268,Candidate,27 ohm 1%
+1k,Resistor_SMD:R_0201_0603Metric,Yageo,RC0201FR-071KL,C138165,Candidate,1 kohm 1%
+10k,Resistor_SMD:R_0201_0603Metric,Yageo,RC0201FR-0710KL,C106225,Candidate,10 kohm 1%
+5.1k,Resistor_SMD:R_0402_1005Metric,Yageo,RC0402FR-075K1L,C105872,Candidate,5.1 kohm 1% for USB-C CC
+EVQP7A01P,Button_Switch_SMD:SW_SPST_EVQP7A,Panasonic,EVQP7A01P,C79167,Design-specified,
+RP2354A,Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm,Raspberry Pi,SC1511(13)-A4,,Design-specified,RP2354A A4 stepping. No verified LCSC code.
+TLV75533PDRVR,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,Texas Instruments,TLV75533PDRVR,C2861750,Design-specified,
+USBLC6-2P6,Package_TO_SOT_SMD:SOT-666,STMicroelectronics,USBLC6-2P6,C2827693,Design-specified,
+48037-1000,AnzaKeys:USB_A_Molex_48037-1000,Molex,48037-1000,C136456,Design-specified,"Right-angle USB-A plug with four SMT contacts and two plated shell slots. Molex specifies a 1.20 to 1.60 mm PCB."
+1054440001,Connector_USB:USB_C_Plug_Molex_105444,Molex,1054440001,C134082,Design-specified,Verify edge-mount plug fit on the 1.2 mm prototype PCB.
+12MHz,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,Abracon,ABM8-272-T3,C20625731,Design-specified,"12 MHz, 10 pF load, 50 Ω maximum ESR. Validate startup and USB clock on the prototype."

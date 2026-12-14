@@ -1,0 +1,32 @@
+(footprint "Programming_EdgeFinger_1.6x0.65mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Single flat programming contact for a 1.27 mm pitch edge fixture, with the PCB edge 1 mm from the pad center")
+	(tags "test point programming edge finger")
+	(property "Reference" "REF**"
+		(at -1.65 0 0)
+		(layer "F.SilkS")
+		(effects (font (size 0.8 0.8) (thickness 0.12)))
+	)
+	(property "Value" "Programming_EdgeFinger_1.6x0.65mm"
+		(at -1.65 0 0)
+		(layer "F.Fab")
+		(effects (font (size 0.8 0.8) (thickness 0.12)))
+	)
+	(attr exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -0.95 -0.475)
+		(end 0.95 0.475)
+		(stroke (width 0.05) (type solid))
+		(fill no)
+		(layer "F.CrtYd")
+	)
+	(pad "1" smd rect
+		(at 0 0)
+		(size 1.6 0.65)
+		(layers "F.Cu" "F.Mask")
+	)
+	(embedded_fonts no)
+)
